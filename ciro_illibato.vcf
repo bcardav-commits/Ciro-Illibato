@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Illibato;Ciro;;;
+FN:Ciro Illibato
+ORG:Deagle
+TITLE:CEO
+TEL;TYPE=CELL,VOICE:+393475497733
+EMAIL;TYPE=WORK:ciro.illibato@deagle.it
+ADR;TYPE=WORK:;;Viale Impero snc - Consorzio Il Sole;Pomigliano d'Arco;NA;80038;Italy
+URL:https://deagle.it
+END:VCARD
